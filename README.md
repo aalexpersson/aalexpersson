@@ -1,6 +1,6 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aalexpersson&label=Profile%20views&color=0e75b6&style=flat" alt="aalexpersson" /> </p>
 
-- 👋 Hi, I’m @aalexpersson a Reasearch Assistant in Data Science and AI.
+- 👋 Hi, I’m @aalexpersson.
 <!--- 👀 I’m interested in Software development, AI, data science and everything that has to do with space🪐🌌-->
 - 🧑‍🎓 I have a Bachelor's degree of Science in software engineering from Chalmers University of Technology.
 - 🧑‍🎓 I have a Master's degree of Science in Computer Science - Algorithms, Programming Languages and Logic.
